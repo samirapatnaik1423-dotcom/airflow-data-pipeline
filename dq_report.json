@@ -1,0 +1,9 @@
+{
+    "row_count": 200,
+    "null_checks": {
+        "name\tage\temail\tphone\tcity\tstate\tpincode\torders\torder_id\tlast_order_date\ttotal_spend": 0
+    },
+    "unique_checks": {},
+    "column_validation": {},
+    "profiling": {}
+}
